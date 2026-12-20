@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <cardealer>
-  <lastupdate>2026-12-20T21:23:58Z</lastupdate>
+  <lastupdate>2026-12-20T21:25:40Z</lastupdate>
   <classifieds>
     <classified>
       <unique_id>18325153786</unique_id>
@@ -15,7 +15,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>310</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11adec/0eb604174289bc8d3026c3e5d5cc/Lampa-Prawa-Przod-Hyundai-I10-II-92102-B9300-Europa</photo>
         <photo>https://a.allegroimg.com/original/1117d1/ac6e16eb4495b5e9c2a93d1b160c/Lampa-Prawa-Przod-Hyundai-I10-II-92102-B9300-Europa-Stan-opakowania-zastepcze</photo>
@@ -40,7 +39,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>240</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/113893/47f2be12421ea6c1dadef04e628f/Fotele-Kanapa-Opel-Insignia-A-Lift-Kombi-Europa</photo>
         <photo>https://a.allegroimg.com/original/1184b3/1d01c3e143b1abe7ca6f2501bf14/Fotele-Kanapa-Opel-Insignia-A-Lift-Kombi-Europa-Numer-katalogowy-czesci-INSIGNIA-A-LIFT</photo>
@@ -65,7 +63,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>2039</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11d87b/295ae5b04a51ac2f4125f6718e0d/Alternator-VW-UP-1-0-MPI-04C903023B</photo>
         <photo>https://a.allegroimg.com/original/11ff72/3822e88b4732bc6285e256b28a3a/Alternator-VW-UP-1-0-MPI-04C903023B-Numer-katalogowy-czesci-SEAT-MII-CITIGO-VW-UP</photo>
@@ -86,7 +83,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>240</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/112981/eff8d84c40dca137ed715b26ec42/Fotele-Kanapa-Pol-Skora-Skoda-Octavia-III-Kombi-Europa</photo>
         <photo>https://a.allegroimg.com/original/11662a/c49dbeac42a18afe820d92c25ee3/Fotele-Kanapa-Pol-Skora-Skoda-Octavia-III-Kombi-Europa-Numer-katalogowy-czesci-5Q4881105A-al</photo>
@@ -108,7 +104,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>100</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11ad99/7e4570e14ec391fa4833d0b6deaa/Drzwi-Prawy-Przod-VW-Polo-6R-5D-LD7R</photo>
         <photo>https://a.allegroimg.com/original/11db5a/d5be567849fd9332350d367a6735/Drzwi-Prawy-Przod-VW-Polo-6R-5D-LD7R-Numer-katalogowy-czesci-TOC47213</photo>
@@ -120,8 +115,8 @@
     <classified>
       <unique_id>18911668521</unique_id>
       <manufacturer_number>72025839</manufacturer_number>
-      <title>Φανάρι εμπρός αριστερό XENON EU 72025839 BMW E90 E91 Facelift 08-13</title>
-      <description>Φανάρι εμπρός αριστερό XENON EU 72025839 BMW E90 E91 Facelift 08-13
+      <title>Αριστερό Φανάρι εμπρόςΘΙΟΥ ΦΩΤΙΣΜΟΥ XENON EU 72025839 BMW E90 E91 Facelift 08-13</title>
+      <description>Αριστερό Φανάρι εμπρόςΘΙΟΥ ΦΩΤΙΣΜΟΥ XENON EU 72025839 BMW E90 E91 Facelift 08-13
 Κατασκευαστής: OEM
 Κωδικός OEM: 72025839
 Πλευρά τοποθέτησης: Αριστερή
@@ -130,7 +125,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>310</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11e612/20e85e6440049efab9ebf642e1c2/Lampa-Lewa-Przod-BMW-E90-LIFT-Bi-Xenon-LED-NIE-SKRETNY-72025839-Europa</photo>
         <photo>https://a.allegroimg.com/original/114f71/875e75bb4b0b823b9b28ae329dc1/Lampa-Lewa-Przod-BMW-E90-LIFT-Bi-Xenon-LED-NIE-SKRETNY-72025839-Europa-Numer-katalogowy-czesci-72025839</photo>
@@ -151,7 +145,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>386</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/117430/da2e7ea54103ad4281bfde809b1b/Felgi-Aluminiowe-Opel-Corsa-D-16-6-0-ET40-5X110</photo>
         <photo>https://a.allegroimg.com/original/11785b/7888f9054463afd1c97225b7c19c/Felgi-Aluminiowe-Opel-Corsa-D-16-6-0-ET40-5X110-Liczba-felg-w-ofercie-4-szt</photo>
@@ -174,7 +167,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>240</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/1164a7/62def2bd46398167b62c0844b579/Fotele-Kanapa-Seat-Altea-Lift-Europa</photo>
         <photo>https://a.allegroimg.com/original/1101a6/423f6fff43d88685c5c360d11cc9/Fotele-Kanapa-Seat-Altea-Lift-Europa-Numer-katalogowy-czesci-TPR26601</photo>
@@ -187,8 +179,8 @@
     <classified>
       <unique_id>19041092133</unique_id>
       <manufacturer_number>02.2026.PTP250</manufacturer_number>
-      <title>INSIGNIA B ΣΤΑΘΕΡΟ ΑΓΡΟΤΙΚΟ ΚΑΘΙΣΜΑ ΚΑΝΑΠΕ ΔΕΡΜΑ (Ευρωπαϊκό)</title>
-      <description>INSIGNIA B ΣΤΑΘΕΡΟ ΑΓΡΟΤΙΚΟ ΚΑΘΙΣΜΑ ΚΑΝΑΠΕ ΔΕΡΜΑ (Ευρωπαϊκό)
+      <title>INSIGNIA B Σαλόνι AGR (Καθίσματα) ΔΕΡΜΑ (Ευρωπαϊκό)</title>
+      <description>INSIGNIA B Σαλόνι AGR (Καθίσματα) ΔΕΡΜΑ (Ευρωπαϊκό)
 Κατασκευαστής: Opel OE
 Κωδικός OEM: 02.2026.PTP250
 Κατάσταση: Używany
@@ -196,7 +188,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>240</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11e58a/3829be744e828f2385143c132aaf/Fotele-Kanapa-Skora-Opel-Insignia-B-Kombi-Europa</photo>
         <photo>https://a.allegroimg.com/original/112bc2/a0e69dcd441194b9d85b9d15b50e/Fotele-Kanapa-Skora-Opel-Insignia-B-Kombi-Europa-Numer-katalogowy-czesci-02-2026-PTP250</photo>
@@ -220,7 +211,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>100</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/115cfd/56d993fb43a3b0c9e49ebff6951a/Drzwi-Prawy-Przod-Renault-Megane-IV-HB-DV369</photo>
         <photo>https://a.allegroimg.com/original/117960/c36406ea41c8b510edcfa55b284e/Drzwi-Prawy-Przod-Renault-Megane-IV-HB-DV369-Numer-katalogowy-czesci-RENAULT-MEGANE-IV-4-DRZWI-PRZEDNIE-PRAWE-PRZOD-DV369-BIALE</photo>
@@ -240,7 +230,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>240</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11f408/e1b6b93b4e11b9ab1cbec68502e3/Fotel-Kierowcy-Hyundai-IX20</photo>
         <photo>https://a.allegroimg.com/original/11f3e5/3fbe1a4048ab9606fb995fd90d24/Fotel-Kierowcy-Hyundai-IX20-Stan-opakowania-zastepcze</photo>
@@ -259,7 +248,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>1682</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/117b8f/268b08e44aee82900603587252bb/Skrzynia-Biegow-Mitsubishi-ASX-1-6-Mivec</photo>
         <photo>https://a.allegroimg.com/original/11dd1e/2f1239a44e4f97569a5f1ed567c7/Skrzynia-Biegow-Mitsubishi-ASX-1-6-Mivec-Stan-opakowania-zastepcze</photo>
@@ -283,7 +271,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>3000</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11827a/a5a135f54077becbb70899827fd7/Wtrysk-Wtryski-Fiat-Alfa-1-6-MJet-0445110524</photo>
         <photo>https://a.allegroimg.com/original/11d87b/9a7bca50464985ce0c0f3f47f9fb/Wtrysk-Wtryski-Fiat-Alfa-1-6-MJet-0445110524-Numer-katalogowy-czesci-0445110524</photo>
@@ -294,8 +281,8 @@
     <classified>
       <unique_id>18650523154</unique_id>
       <manufacturer_number>zderzak przód xenon bmw e90 e91 2007r</manufacturer_number>
-      <title>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος 2007</title>
-      <description>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος 2007
+      <title>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος κατασκευής 2007</title>
+      <description>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος κατασκευής 2007
 Κατασκευαστής: BMW OE
 Κωδικός OEM: zderzak przód xenon bmw e90 e91 2007r
 Κατάσταση: Με ζημιά
@@ -303,7 +290,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>92</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/112a28/75e655664fd699f23223627ee5b2/Zderzak-Przod-Xenon-BMW-E90-E91-05</photo>
         <photo>https://a.allegroimg.com/original/11a1a3/119b59394b88ab4ab0ef744e97e8/Zderzak-Przod-Xenon-BMW-E90-E91-05-Stan-opakowania-zastepcze</photo>
@@ -328,7 +314,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>1564</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11e9eb/3292d7d04079974f20f580a497bc/Blok-Silnika-Opel-1-3-CDTi-A13DTE</photo>
         <photo>https://a.allegroimg.com/original/11edc6/164d5fe1486c84d6bdd25b7bac2e/Blok-Silnika-Opel-1-3-CDTi-A13DTE-Stan-opakowania-zastepcze</photo>
@@ -352,7 +337,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>138</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11a8b7/94901e69439cba23579739e5918e/Silnik-Audi-A4-B8-Lift-1-8-TFSI-CJE</photo>
         <photo>https://a.allegroimg.com/original/11ba8d/8834389245fc87027ace56c0aebd/Silnik-Audi-A4-B8-Lift-1-8-TFSI-CJE-Stan-opakowania-zastepcze</photo>
@@ -375,7 +359,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>138</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/1187cf/590ecb1b49eaa9656b675f8d41d4/Silnik-1-2-Dacia-Sandero-D4F-732</photo>
         <photo>https://a.allegroimg.com/original/1135ec/ca3f468c489aa69e6a0e4029e64e/Silnik-1-2-Dacia-Sandero-D4F-732-Stan-opakowania-zastepcze</photo>
@@ -398,7 +381,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>1682</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/1108ca/f41a0ddc478ab643ba901a84dc30/Skrzynia-Biegow-VW-Seat-Skoda-1-4-1-6-FXQ</photo>
         <photo>https://a.allegroimg.com/original/112981/dacb14ad479cb68d1b8199e1a4c6/Skrzynia-Biegow-VW-Seat-Skoda-1-4-1-6-FXQ-Numer-katalogowy-czesci-SKRZYNIA-BIEGOW-FXQ-GOLF</photo>
@@ -419,7 +401,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>1564</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11dc42/f4e11d27467690c5190512a89daf/Blok-Silnika-Nominal-AUDI-3-0-TDI-CCWA</photo>
         <photo>https://a.allegroimg.com/original/1119aa/e19400744440b5b09526637c3889/Blok-Silnika-Nominal-AUDI-3-0-TDI-CCWA-Stan-opakowania-zastepcze</photo>
@@ -445,7 +426,6 @@
 Τιμή συζητήσιμη</description>
       <category_id>3000</category_id>
       <price>0</price>
-      <negotiable>1</negotiable>
       <photos>
         <photo>https://a.allegroimg.com/original/11c525/06cc4e9146b693e143d80eae6ed6/Wtrysk-Wtryski-VW-Audi-Seat-Skoda-1-6-TDI-03L130277S</photo>
         <photo>https://a.allegroimg.com/original/114363/8e201fd54f588fa4c753cda2da0b/Wtrysk-Wtryski-VW-Audi-Seat-Skoda-1-6-TDI-03L130277S-Numer-katalogowy-czesci-03L130277S</photo>
