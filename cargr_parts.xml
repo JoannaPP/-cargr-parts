@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <cardealer>
-  <lastupdate>2026-12-20T20:07:27Z</lastupdate>
+  <lastupdate>2026-12-20T20:23:39Z</lastupdate>
   <classifieds>
-    <classified>
-      <id>18325153786</id>
-      <title>Προβολέας εμπρός Hyundai i10 II Lift 14-17R ΔΕΞΙΟΣ Ευρώπη 92102B9300</title>
-      <description>Προβολέας εμπρός Hyundai i10 II Lift 14-17R ΔΕΞΙΟΣ Ευρώπη 92102B9300
+    <classified unique_id="18325153786">
+      <title>Φανάρι εμπρός Hyundai i10 II Facelift 14-17R Δεξιό (Ευρωπαϊκό) 92102B9300</title>
+      <description>Φανάρι εμπρός Hyundai i10 II Facelift 14-17R Δεξιό (Ευρωπαϊκό) 92102B9300
 Κατασκευαστής: MAKO
 Κωδικός OEM: 92102 B9300
-Πλευρά τοποθέτησης: δεξιά
-Κατάσταση: Μεταχειρισμένο
+Πλευρά τοποθέτησης: Δεξιά
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>75</price>
       <category_id>310</category_id>
@@ -26,13 +25,12 @@
         <photo>https://a.allegroimg.com/original/110467/41be27cc417db36fcf60ec71859f</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19041081652</id>
-      <title>ΠΟΛΥΘΡΟΝΕΣ ΚΑΙ ΚΑΝΑΠΕΔΕΣ INSIGNIA A LIFT KOMBI ΗΛΕΚΤΡΙΚΕΣ. ΟΜΟΡΦΕΣ</title>
-      <description>ΠΟΛΥΘΡΟΝΕΣ ΚΑΙ ΚΑΝΑΠΕΔΕΣ INSIGNIA A LIFT KOMBI ΗΛΕΚΤΡΙΚΕΣ. ΟΜΟΡΦΕΣ
+    <classified unique_id="19041081652">
+      <title>Σαλόνι (Εμπρός &amp; πίσω καθίσματα) INSIGNIA A Facelift KOMBI Ηλεκτρικά, σε άριστη κατάσταση</title>
+      <description>Σαλόνι (Εμπρός &amp; πίσω καθίσματα) INSIGNIA A Facelift KOMBI Ηλεκτρικά, σε άριστη κατάσταση
 Κατασκευαστής: Opel OE
 Κωδικός OEM: INSIGNIA A LIFT
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>164</price>
       <category_id>240</category_id>
@@ -49,13 +47,12 @@
         <photo>https://a.allegroimg.com/original/1101fa/aaf4cefa4ec9924c97f34d4caf63</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18923775963</id>
+    <classified unique_id="18923775963">
       <title>SEAT MII CITIGO VW UP 1.0 MPI ΕΝΑΛΛΑΚΤΗΣ 04C903023B</title>
       <description>SEAT MII CITIGO VW UP 1.0 MPI ΕΝΑΛΛΑΚΤΗΣ 04C903023B
 Κατασκευαστής: SEAT OE
 Κωδικός OEM: SEAT MII CITIGO VW UP
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>58</price>
       <category_id>2039</category_id>
@@ -68,13 +65,12 @@
         <photo>https://a.allegroimg.com/original/11533c/d629ad8b4419a141ee50e227a48e/Alternator-VW-UP-1-0-MPI-04C903023B-Typ-samochodu-Samochody-osobowe</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19041128739</id>
-      <title>Skoda Octavia 3 III στέισον βάγκον Σετ καθισμάτων με καναπέ από ημι-δέρμα</title>
-      <description>Skoda Octavia 3 III στέισον βάγκον Σετ καθισμάτων με καναπέ από ημι-δέρμα
+    <classified unique_id="19041128739">
+      <title>Skoda Octavia 3 III Combi / Station Wagon Πλήρες σαλόνι (Καθίσματα) από ημι-δέρμα</title>
+      <description>Skoda Octavia 3 III Combi / Station Wagon Πλήρες σαλόνι (Καθίσματα) από ημι-δέρμα
 Κατασκευαστής: Skoda OE
 Κωδικός OEM: 5Q4881105A al
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>257</price>
       <category_id>240</category_id>
@@ -87,14 +83,13 @@
         <photo>https://a.allegroimg.com/original/113377/65ac92b64b69bbcad8f1dd3b42a7/Fotele-Kanapa-Pol-Skora-Skoda-Octavia-III-Kombi-Europa-Jakosc-czesci-zgodnie-z-GVO-O-oryginal-z-logo-producenta-pojazdu-OE</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18714077195</id>
+    <classified unique_id="18714077195">
       <title>VW POLO 6R 09-14 ΔΕΞΙΑ ΜΠΡΟΣΤΙΝΗ ΠΟΡΤΑ LD7R 5D</title>
       <description>VW POLO 6R 09-14 ΔΕΞΙΑ ΜΠΡΟΣΤΙΝΗ ΠΟΡΤΑ LD7R 5D
 Κατασκευαστής: Volkswagen OE
 Κωδικός OEM: TOC47213
-Πλευρά τοποθέτησης: εμπρός - δεξιά
-Κατάσταση: Μεταχειρισμένο
+Πλευρά τοποθέτησης: Przód - Δεξιά
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>222</price>
       <category_id>100</category_id>
@@ -107,14 +102,13 @@
         <photo>https://a.allegroimg.com/original/11f342/6cda969e46918e65e4b9b0b6ad54/Drzwi-Prawy-Przod-VW-Polo-6R-5D-LD7R-Strona-zabudowy-przod-prawa</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18911668521</id>
-      <title>ΑΡΙΣΤΕΡΟΣ ΠΡΟΒΟΛΕΑΣ ΕΜΠΡΟΣΘΙΟΥ ΦΑΝΑΡΙΟΥ XENON EU 72025839 BMW E90 E91 LIFT 08-13</title>
-      <description>ΑΡΙΣΤΕΡΟΣ ΠΡΟΒΟΛΕΑΣ ΕΜΠΡΟΣΘΙΟΥ ΦΑΝΑΡΙΟΥ XENON EU 72025839 BMW E90 E91 LIFT 08-13
+    <classified unique_id="18911668521">
+      <title>Φανάρι εμπρός αριστερό XENON EU 72025839 BMW E90 E91 Facelift 08-13</title>
+      <description>Φανάρι εμπρός αριστερό XENON EU 72025839 BMW E90 E91 Facelift 08-13
 Κατασκευαστής: OEM
 Κωδικός OEM: 72025839
-Πλευρά τοποθέτησης: αριστερή
-Κατάσταση: Μεταχειρισμένο
+Πλευρά τοποθέτησης: Αριστερή
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>411</price>
       <category_id>310</category_id>
@@ -130,11 +124,10 @@
         <photo>https://a.allegroimg.com/original/11e5e7/1a207a8b4f8ca07c565a0222b98c/Lampa-Lewa-Przod-BMW-E90-LIFT-Bi-Xenon-LED-NIE-SKRETNY-72025839-Europa-Wersja-Europejska</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18022556279</id>
+    <classified unique_id="18022556279">
       <title>Αλουμινένια ζάντα Opel OE για τα μοντέλα OPEL CORSA, D, ASTRA, H, MERIVA, 6,0&quot; x 16&quot;, 5x110, ET 40</title>
       <description>Αλουμινένια ζάντα Opel OE για τα μοντέλα OPEL CORSA, D, ASTRA, H, MERIVA, 6,0&quot; x 16&quot;, 5x110, ET 40
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>240</price>
       <category_id>386</category_id>
@@ -148,13 +141,12 @@
         <photo>https://a.allegroimg.com/original/11ec8e/c53eb65e46879ea7957bfbc7c80f/Felgi-Aluminiowe-Opel-Corsa-D-16-6-0-ET40-5X110-Srednica-felgi-16</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19041138576</id>
-      <title>Seat Altea 13r lift Καθίσματα με καναπέ (σετ) Ευρώπη</title>
-      <description>Seat Altea 13r lift Καθίσματα με καναπέ (σετ) Ευρώπη
+    <classified unique_id="19041138576">
+      <title>Seat Altea 13r Facelift Πλήρες σαλόνι (Καθίσματα) (σετ) (Ευρωπαϊκό)</title>
+      <description>Seat Altea 13r Facelift Πλήρες σαλόνι (Καθίσματα) (σετ) (Ευρωπαϊκό)
 Κατασκευαστής: SEAT OE
 Κωδικός OEM: TPR26601
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>137</price>
       <category_id>240</category_id>
@@ -168,13 +160,12 @@
         <photo>https://a.allegroimg.com/original/1186a4/344fab344ef4ba066b407dd0512b/Fotele-Kanapa-Seat-Altea-Lift-Europa-Typ-samochodu-Samochody-osobowe</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19041092133</id>
-      <title>INSIGNIA B ΣΤΑΘΕΡΟ ΑΓΡΙΚΟ ΚΑΘΙΣΜΑ ΚΑΝΑΠΕ ΔΕΡΜΑ ΕΥΡΩΠΗΣ</title>
-      <description>INSIGNIA B ΣΤΑΘΕΡΟ ΑΓΡΙΚΟ ΚΑΘΙΣΜΑ ΚΑΝΑΠΕ ΔΕΡΜΑ ΕΥΡΩΠΗΣ
+    <classified unique_id="19041092133">
+      <title>INSIGNIA B Σαλόνι AGR (Καθίσματα) ΔΕΡΜΑ (Ευρωπαϊκό)</title>
+      <description>INSIGNIA B Σαλόνι AGR (Καθίσματα) ΔΕΡΜΑ (Ευρωπαϊκό)
 Κατασκευαστής: Opel OE
 Κωδικός OEM: 02.2026.PTP250
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>205</price>
       <category_id>240</category_id>
@@ -189,14 +180,13 @@
         <photo>https://a.allegroimg.com/original/11bc5c/a24331774463b387cdbdb2fb626b/Fotele-Kanapa-Skora-Opel-Insignia-B-Kombi-Europa-Kod-taryfy-celnej-85044083</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18923064087</id>
+    <classified unique_id="18923064087">
       <title>RENAULT MEGANE IV 4 ΠΟΡΤΕΣ, ΔΕΞΙΑ ΕΜΠΡΟΣΘΙΑ ΠΟΡΤΑ DV369, ΛΕΥΚΟ</title>
       <description>RENAULT MEGANE IV 4 ΠΟΡΤΕΣ, ΔΕΞΙΑ ΕΜΠΡΟΣΘΙΑ ΠΟΡΤΑ DV369, ΛΕΥΚΟ
 Κατασκευαστής: Renault OE
 Κωδικός OEM: RENAULT MEGANE IV 4 DRZWI PRZEDNIE PRAWE PRZÓD DV369 BIAŁE
-Πλευρά τοποθέτησης: εμπρός - δεξιά
-Κατάσταση: Μεταχειρισμένο
+Πλευρά τοποθέτησης: Przód - Δεξιά
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>342</price>
       <category_id>100</category_id>
@@ -208,13 +198,12 @@
         <photo>https://a.allegroimg.com/original/112f50/1172a08648788de471432a9d00ef/Drzwi-Prawy-Przod-Renault-Megane-IV-HB-DV369-Producent-czesci-Renault-OE</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18517532401</id>
-      <title>ΣΕΤ ΚΑΘΙΣΜΑΤΩΝ: ΚΑΝΑΠΕΣ, ΚΑΘΙΣΜΑ ΟΔΗΓΟΥ ΚΑΙ ΣΥΝΟΔΟΥ HYUNDAI IX20</title>
-      <description>ΣΕΤ ΚΑΘΙΣΜΑΤΩΝ: ΚΑΝΑΠΕΣ, ΚΑΘΙΣΜΑ ΟΔΗΓΟΥ ΚΑΙ ΣΥΝΟΔΟΥ HYUNDAI IX20
+    <classified unique_id="18517532401">
+      <title>ΣΕΤ ΚΑΘΙΣΜΑΤΩΝ: ΚΑΝΑΠΕΣ, ΚΑΘΙΣΜΑ ΟΔΗΓΟΥ ΚΑΙ ΣΥΝΟΔΟΙΟΥ HYUNDAI IX20</title>
+      <description>ΣΕΤ ΚΑΘΙΣΜΑΤΩΝ: ΚΑΝΑΠΕΣ, ΚΑΘΙΣΜΑ ΟΔΗΓΟΥ ΚΑΙ ΣΥΝΟΔΟΙΟΥ HYUNDAI IX20
 Κατασκευαστής: Hyundai OE
 Κωδικός OEM: Fotel Kierowcy Hyundai
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>86</price>
       <category_id>240</category_id>
@@ -225,8 +214,7 @@
         <photo>https://a.allegroimg.com/original/11f3e5/3fbe1a4048ab9606fb995fd90d24/Fotel-Kierowcy-Hyundai-IX20-Stan-opakowania-zastepcze</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18417096005</id>
+    <classified unique_id="18417096005">
       <title>Κιβώτιο ταχυτήτων F5M431VZR MITSUBISHI ASX 1.6 MIVEC 4A92 117KM 16R</title>
       <description>Κιβώτιο ταχυτήτων F5M431VZR MITSUBISHI ASX 1.6 MIVEC 4A92 117KM 16R
 Κατασκευαστής: Mitsubishi OE
@@ -247,13 +235,12 @@
         <photo>https://a.allegroimg.com/original/11a915/c71e15b54864b09e3540044f79c6/Skrzynia-Biegow-Mitsubishi-ASX-1-6-Mivec-Typ-samochodu-Samochody-osobowe</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18682786728</id>
-      <title>Fiat 500X 1.6 M-JET ΨΕΚΑΣΜΟΣ ΨΕΚΑΣΤΗΣ 0445110524</title>
-      <description>Fiat 500X 1.6 M-JET ΨΕΚΑΣΜΟΣ ΨΕΚΑΣΤΗΣ 0445110524
+    <classified unique_id="18682786728">
+      <title>Fiat 500X 1.6 M-JET Μπεκ 0445110524</title>
+      <description>Fiat 500X 1.6 M-JET Μπεκ 0445110524
 Κατασκευαστής: Fiat OE
 Κωδικός OEM: 0445110524
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>103</price>
       <category_id>3000</category_id>
@@ -265,8 +252,7 @@
         <photo>https://a.allegroimg.com/original/112b25/32d5c061464ab788a416040ed1be/Wtrysk-Wtryski-Fiat-Alfa-1-6-MJet-0445110524-Producent-czesci-Fiat-OE</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18650523154</id>
+    <classified unique_id="18650523154">
       <title>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος 2007</title>
       <description>Μπροστινός προφυλακτήρας με φώτα xenon για BMW E90, E91, έτος 2007
 Κατασκευαστής: BMW OE
@@ -288,13 +274,12 @@
         <photo>https://a.allegroimg.com/original/119adf/34b0d8674627aa9923e099458881</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18643279220</id>
+    <classified unique_id="18643279220">
       <title>Κινητήρας Opel Fiat 1.3 CDTI A13DTE</title>
       <description>Κινητήρας Opel Fiat 1.3 CDTI A13DTE
 Κατασκευαστής: Opel OE
 Κωδικός OEM: 55212839 OPEL FIAT A13DTE
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>188</price>
       <category_id>1564</category_id>
@@ -310,13 +295,12 @@
         <photo>https://a.allegroimg.com/original/1104d2/1a825077402ab19970f03b37d066</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18322646053</id>
-      <title>Κινητήρας Audi A4 B8 lift 1.8 TFSI CJE</title>
-      <description>Κινητήρας Audi A4 B8 lift 1.8 TFSI CJE
+    <classified unique_id="18322646053">
+      <title>Κινητήρας Audi A4 B8 Facelift 1.8 TFSI CJE</title>
+      <description>Κινητήρας Audi A4 B8 Facelift 1.8 TFSI CJE
 Κατασκευαστής: Audi OE
 Κωδικός OEM: AUDI A4 B8 A5 8T SILNIK
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>2053</price>
       <category_id>138</category_id>
@@ -331,13 +315,12 @@
         <photo>https://a.allegroimg.com/original/11cf97/66028c6f453fb6d849787d2485be/Silnik-Audi-A4-B8-Lift-1-8-TFSI-CJE-Typ-silnika-benzynowy</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18527979170</id>
+    <classified unique_id="18527979170">
       <title>LOGAN II SANDERO 2016, κινητήρας 1.2 D4FF732 D4F732 D4F</title>
       <description>LOGAN II SANDERO 2016, κινητήρας 1.2 D4FF732 D4F732 D4F
 Κατασκευαστής: Dacia OE
 Κωδικός OEM: D4FF732 D4F732 D4F
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>753</price>
       <category_id>138</category_id>
@@ -352,13 +335,12 @@
         <photo>https://a.allegroimg.com/original/11129e/5991c5254c42897d0e997664d296/Silnik-1-2-Dacia-Sandero-D4F-732-Typ-silnika-benzynowy</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19150214333</id>
+    <classified unique_id="19150214333">
       <title>Κιβώτιο ταχυτήτων FXQ GOLF V 1.4</title>
       <description>Κιβώτιο ταχυτήτων FXQ GOLF V 1.4
 Κατασκευαστής: Volkswagen OE
 Κωδικός OEM: SKRZYNIA BIEGÓW FXQ GOLF
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>222</price>
       <category_id>1682</category_id>
@@ -371,13 +353,12 @@
         <photo>https://a.allegroimg.com/original/11f100/448fb11641f5ade098fff567b4b9/Skrzynia-Biegow-VW-Seat-Skoda-1-4-1-6-FXQ-Jakosc-czesci-zgodnie-z-GVO-O-oryginal-z-logo-producenta-pojazdu-OE</photo>
       </photos>
     </classified>
-    <classified>
-      <id>18349351772</id>
-      <title>AUDI 3.0 TDI CCW ΚΕΝΤΡΟ ΚΙΝΗΤΗΡΑ ΚΑΤΩ ΑΞΟΝΑΣ ΕΜΒΟΛΩΝ</title>
-      <description>AUDI 3.0 TDI CCW ΚΕΝΤΡΟ ΚΙΝΗΤΗΡΑ ΚΑΤΩ ΑΞΟΝΑΣ ΕΜΒΟΛΩΝ
+    <classified unique_id="18349351772">
+      <title>AUDI 3.0 TDI CCW Κορμός κινητήρα (Μπλοκ) με στρόφαλο &amp; πιστόνια</title>
+      <description>AUDI 3.0 TDI CCW Κορμός κινητήρα (Μπλοκ) με στρόφαλο &amp; πιστόνια
 Κατασκευαστής: Audi OE
 Κωδικός OEM: CCWA CCW
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>513</price>
       <category_id>1564</category_id>
@@ -395,13 +376,12 @@
         <photo>https://a.allegroimg.com/original/113494/5a2d6880463ba54795f2e2528c20</photo>
       </photos>
     </classified>
-    <classified>
-      <id>19146336940</id>
-      <title>ΜΗΧΑΝΙΣΜΟΣ ΕΚΤΟΞΕΥΣΗΣ 03L130277S SKODA OCTAVIA II LIFT (08-13) 1.6 TDI CAY</title>
-      <description>ΜΗΧΑΝΙΣΜΟΣ ΕΚΤΟΞΕΥΣΗΣ 03L130277S SKODA OCTAVIA II LIFT (08-13) 1.6 TDI CAY
+    <classified unique_id="19146336940">
+      <title>Μπεκ 03L130277S SKODA OCTAVIA II Facelift (08-13) 1.6 TDI CAY</title>
+      <description>Μπεκ 03L130277S SKODA OCTAVIA II Facelift (08-13) 1.6 TDI CAY
 Κατασκευαστής: Skoda OE
 Κωδικός OEM: 03L130277S
-Κατάσταση: Μεταχειρισμένο
+Κατάσταση: Używany
 Αποστολή σε όλη την Ελλάδα.</description>
       <price>240</price>
       <category_id>3000</category_id>
